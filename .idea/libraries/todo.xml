@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="todo">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/todo.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
